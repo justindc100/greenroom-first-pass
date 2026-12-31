@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0",
+  "sourceSha": "bb394d523a43b09cee1a8afeea163f36f2de0afd",
+  "runnerSha": "3c8c4a8e993bef8b59c2f98fd4176cbd17a6d244",
+  "baseBranch": "codex/release-canary-base-3c8c4a8e993b-bb394d523a43",
+  "requiredPlatforms": [
+    "web",
+    "ios"
+  ],
+  "createdAt": "2026-12-31T06:31:36.144Z",
+  "execution": "not-started"
+}
