@@ -991,3 +991,5 @@ struct WeeklyTargetView: View {
         .navigationTitle("Weekly target")
     }
 }
+
+// canary 89a6c87005f6 / f080f102228e
